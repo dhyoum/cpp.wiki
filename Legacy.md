@@ -5,9 +5,9 @@ void (*f)(int);
 ```
 - member function pointer ( .* , ->* : member access operator )
 ```c
-  void (Class:*f) (int);
-  Dialog dlg; (dlg.* f)(20);
-  Dialog* pDlg; (pDlg->* f)(20);
+void (Class:*f) (int);
+Dialog dlg; (dlg.* f)(20);
+Dialog* pDlg; (pDlg->* f)(20);
 ```
 - [operator new](https://en.cppreference.com/w/cpp/memory/new/operator_new) : 
   - 사용자 정의 메모리 할당 방식 사용 가능 : 첫번째 인자는 size_t 로 해야함.
