@@ -1,18 +1,5 @@
 # Modern C++
 
-
-### Move semantics
-- ownership move
-- casting
-- rule of 5, noexcept
-- POD / trivial
-```c
-static_cast<int&&>() => std::move()
-```
-- call by value 에 의한 함수동작도 나쁘지 않다. ( 추가비용 : move 1회 )
-```c
-void setObject(Object o) { obj = move(o); }
-```
 ### [Universal reference](https://isocpp.org/blog/2012/11/universal-references-in-c11-scott-meyers)
 ### Perfect forwarding
 - what is the concept of forwarding ?
@@ -105,3 +92,15 @@ tuple<int, short, double> t3(1,2,3.4); auto[a1, a2, a3] = t3;
 ### mutex, condition_variable, atomic
 ### future, promise, packaged_task
 ### boost::optional, boost::variant, boost:fibers
+
+### link
+- [cpp core guide](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+- [Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
+- [cpprefernece](https://en.cppreference.com/w/)
+- [modoo](https://modoocode.com/135)
+- [soen](http://soen.kr/)
+- [godbolt](https://godbolt.org/)
+- [mingw](https://nuwen.net/)
+- [Modern C++ Design](http://index-of.co.uk/C++/C++%20Design%20Generic%20Programming%20and%20Design%20Patterns%20Applied.pdf)
+- [Effective C++](https://doc.lagout.org/programmation/C/Addison.Wesley.Effective.CPP.3rd.Edition.May.2005.pdf)
+- [Effective Modern C++](https://moodle.ufsc.br/pluginfile.php/2377667/mod_resource/content/0/Effective_Modern_C__.pdf)
