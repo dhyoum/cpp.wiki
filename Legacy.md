@@ -18,7 +18,8 @@ void (*f)(int);
   - 인자가 2개이상이고, 내부에 메모리할당이 없음.
   - 마찬가지로, operator delete operator new[] 등도 같이 고려해야함.
 ```c
-  // void* operator new(size_t sz, void* p) { return p; } c++ 표준에 있음으로 별도로 구현 필요 없음.
+  // void* operator new(size_t sz, void* p) { return p; } 
+  // c++ 표준에 있음으로 별도로 구현 필요 없음.
   Point* p = static_cast<Point*>(operator new(sizeof(Point))); // allocate memory
   new(p) Point();     // call initializer 
   p->~Point();        // call destructor
@@ -33,5 +34,6 @@ void (*f)(int);
     p2[i].~Point();
   operator delete(p2);
 
-Point *p3 = new Point[3]{ {0,0}, {1,1}, {2,2} }; // after C++11 using braced-init-list
+// after C++11 using braced-init-list
+Point *p3 = new Point[3]{ {0,0}, {1,1}, {2,2} }; 
 ```
