@@ -1,6 +1,6 @@
 ### Smart pointer
 > 다른 객체의 포인터를 가지고 있는 객체
-- RAII again
+- RAII
 - polymophism
 - unique_ptr : 자원 독점    
   : [how to implement for pImpl idiom?](https://www.fluentcpp.com/2017/09/22/make-pimpl-using-unique_ptr/) 
